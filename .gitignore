@@ -1,0 +1,19 @@
+.env*
+*.sqlite*
+*.xlsx
+*.wav
+*.log
+*.pem
+__pycache__/
+.venv*/
+office/
+sandbox/
+audio/
+.DS_Store
+
+# Local model files and caches
+*.safetensors
+*.pt
+*.bin
+models/
+.cache/
